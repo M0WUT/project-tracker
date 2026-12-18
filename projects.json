@@ -23,5 +23,10 @@
         "name": "CUWS FPGA talk",
         "description": "Files for presentation to CUWS in November 2026",
         "url": "https://github.com/m0wut/p0005_cuws-fpga-talk"
+    },
+    "P0006": {
+        "name": "Lumen PnP Feeders",
+        "description": "M0WUT designed feeders designed to be compatible with Lumen PnP.",
+        "url": "https://github.com/m0wut/p0006_lumen-pnp-feeders"
     }
 }
